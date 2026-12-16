@@ -13,6 +13,8 @@ Many providers say their API is "OpenAI-compatible." In practice, parameters get
 - [Trackers and Data](#trackers-and-data)
 
 ## Provider Compatibility Notes
+  * [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint. Free unlimited tier with 21 keyless free models, no API key required, no credit card. [#opensource](https://github.com/grexlabs/Grexlabs)
+
 
 - [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/compatibility-of-openai-with-dashscope) - Region-specific compatible-mode base URLs, region-bound API keys, and a note that `tools` cannot be combined with `stream=True`.
 - [Anthropic](https://platform.claude.com/docs/en/api/openai-sdk) - Field-by-field support table: `reasoning_effort`, `seed` and `logprobs` are ignored, `n` must be 1, `response_format` accepts only strict `json_schema`, and `usage` detail objects are always empty.
