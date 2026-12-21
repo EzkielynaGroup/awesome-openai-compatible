@@ -14,6 +14,7 @@ Many providers say their API is "OpenAI-compatible." In practice, parameters get
 
 ## Provider Compatibility Notes
 
+- [Ace Data Cloud](https://docs.acedata.cloud/en/guides/openai/openai_chat_completions#gpt-6-3-astra-gpt-6-2-astra-and-gpt-6-2-sol) - Documents which `reasoning_effort` values the hosted Chat Completions endpoint accepts for the Astra and Sol models in the linked section.
 - [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/compatibility-of-openai-with-dashscope) - Region-specific compatible-mode base URLs, region-bound API keys, and a note that `tools` cannot be combined with `stream=True`.
 - [Anthropic](https://platform.claude.com/docs/en/api/openai-sdk) - Field-by-field support table: `reasoning_effort`, `seed` and `logprobs` are ignored, `n` must be 1, `response_format` accepts only strict `json_schema`, and `usage` detail objects are always empty.
 - [Cerebras](https://inference-docs.cerebras.ai/resources/openai) - Documents `n: 1` only, model-dependent `prediction` and `service_tier`, and models that reject `tools` together with `response_format`.
