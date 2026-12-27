@@ -23,6 +23,7 @@ Many providers say their API is "OpenAI-compatible." In practice, parameters get
 - [GreenNode MaaS](https://docs.greennode.ai/ai-stack/agent-base/ai-coding/connect-openai-compatible-to-maas) - Setup guide for OpenAI-compatible tools on GreenNode's pay-as-you-go and Token Plan endpoints, which use different hosts.
 - [Groq](https://console.groq.com/docs/openai) - Lists fields that return a 400 error (`logprobs`, `logit_bias`, `top_logprobs`, `messages[].name`), requires `n` to be 1, and converts `temperature` 0 to `1e-8`.
 - [Kimi](https://platform.kimi.ai/docs/guide/migrating-from-openai-to-kimi) - Migration notes covering a `temperature` range of 0 to 1, `n` limits at low temperature, `tool_choice` support per model, and the unsupported `functions` parameter.
+- [MartLLM](https://martllm.com/docs) - Marketplace of third-party model sellers on one OpenAI-compatible endpoint at `api.martllm.com/v1`; the full catalogue and live per-model prices are served at `/v1/models`.
 - [Mistral AI](https://docs.mistral.ai/api/) - Chat completions reference with Mistral-specific fields such as `random_seed`, `safe_prompt` and `prompt_mode`.
 - [Parallel](https://docs.parallel.ai/chat-api/sdk-compatibility) - Responses API limitations: text-only input, answers streamed as a single text delta, and no per-token usage reporting.
 - [Perplexity](https://docs.perplexity.ai/guides/chat-completions-guide) - Compares the Agent API in Open Responses format with Sonar chat completions, including where search results and citations are returned.
